@@ -76,15 +76,15 @@
   <table width="100%">
     <tr>
       <td width="50%" align="center">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api?username=ParrotXray&show_icons=true&theme=tokyonight&title_color=00fbff&icon_color=00fbff&text_color=8b949e&bg_color=0d1117&border_color=00fbff&hide_border=false&custom_title=evince's%20GitHub%20Stats" />
+        <img width="100%" src="https://github-readme-stats.vercel.app/api?username=verdantide&show_icons=true&theme=tokyonight&title_color=00fbff&icon_color=00fbff&text_color=8b949e&bg_color=0d1117&border_color=00fbff&hide_border=false&custom_title=evince's%20GitHub%20Stats" />
       </td>
       <td width="50%" align="center">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ParrotXray&layout=compact&theme=tokyonight&title_color=00fbff&text_color=8b949e&bg_color=0d1117&border_color=00fbff&hide_border=false" />
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=verdantide&layout=compact&theme=tokyonight&title_color=00fbff&text_color=8b949e&bg_color=0d1117&border_color=00fbff&hide_border=false" />
       </td>
     </tr>
   </table>
   <br />
-  <img width="100%" src="https://streak-stats.demolab.com?user=ParrotXray&theme=tokyonight&fire=00fbff&ring=00fbff" />
+  <img width="100%" src="https://streak-stats.demolab.com?user=verdantide&theme=tokyonight&fire=00fbff&ring=00fbff" />
 </div>
 
 <br />
@@ -94,7 +94,7 @@
 ### 🌊 ACTIVITY ANALYSIS (QUANTUM-WAVE)
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ParrotXray&bg_color=0d1117&color=00fbff&line=00fbff&point=ffffff&area=true&hide_border=true" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=verdantide&bg_color=0d1117&color=00fbff&line=00fbff&point=ffffff&area=true&hide_border=true" width="100%" />
 </div>
 
 <br />
