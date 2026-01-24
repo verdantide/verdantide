@@ -1,20 +1,26 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/render?type=thicker&color=00fbff&height=250&section=header&text=EVINCE&fontSize=90&animation=fadeIn&fontAlignY=38&desc=FUTURISTIC%20SYSTEM%20ONLINE&descAlignY=62&descAlign=50" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=50&pause=1000&color=00fbff&width=435&lines=EVINCE;SYSTEM+ONLINE;ARCHITECT;FOUNDER" alt="Typing SVG" />
 </div>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/System-Online-00fbff?style=for-the-badge&logo=probot&logoColor=black" />
-  <img src="https://img.shields.io/badge/Status-Active-00fbff?style=for-the-badge&logo=statuspage&logoColor=black" />
-  <img src="https://img.shields.io/badge/Security-Encrypted-00fbff?style=for-the-badge&logo=skynet&logoColor=black" />
+  <img src="https://img.shields.io/badge/System-Active-00fbff?style=for-the-badge&logo=ghost&logoColor=black" />
+  <img src="https://img.shields.io/badge/Network-Secure-00fbff?style=for-the-badge&logo=databricks&logoColor=black" />
+  <img src="https://img.shields.io/badge/Uptime-99.9%25-00fbff?style=for-the-badge&logo=statuspage&logoColor=black" />
 </div>
 
 <br />
 
 <div align="center">
   
-  ### 🌌 SYSTEM ARCHITECT & FOUNDER
+  ### 🌌 NEURAL INTERFACE
   
-  `[ INITIALIZING PORTFOLIO PROTOCOL... ]`
+  ```sql
+  [ INITIALIZING PORTFOLIO PROTOCOL... ]
+  > USER: evince
+  > ROLE: System Architect & Founder
+  > STATUS: QUANTUM-LOCKED
+  > FOCUS: Minecraft Infrastructure & Cloud Hosting
+  ```
   
   I am **evince**, a futuristic system architect focused on creating high-performance digital ecosystems. 
   Specializing in Minecraft infrastructures, hosting solutions, and advanced automation.
@@ -27,30 +33,34 @@
 
 ---
 
-### 🚀 MISSION CONTROL (PROJECTS)
+### 🚀 CORE SYSTEMS (ENTERPRISES)
 
-<table width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://img.shields.io/badge/Stormys-00fbff?style=for-the-badge&logo=minecraft&logoColor=black" /><br />
-      <b>Minecraft & Hytale Network</b><br />
-      <i>The ultimate gaming ecosystem.</i><br />
-      <a href="https://stormys.net">stormys.net</a>
-    </td>
-    <td width="50%" align="center">
-      <img src="https://img.shields.io/badge/WAN%20Holdings-00fbff?style=for-the-badge&logo=server&logoColor=black" /><br />
-      <b>Hosting Services</b><br />
-      <i>High-performance enterprise hosting.</i><br />
-      <a href="https://wanholdings.llc">wanholdings.llc</a>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <table width="100%">
+    <tr>
+      <td width="50%" align="center">
+        <img src="https://img.shields.io/badge/Stormys-00fbff?style=for-the-badge&logo=minecraft&logoColor=black" /><br />
+        <br />
+        <img src="https://img.shields.io/badge/ECOSYSTEM-MINECRAFT%20%26%20HYTALE-white?style=flat-square&color=00fbff" /><br />
+        <i>The ultimate gaming network infrastructure.</i><br />
+        <a href="https://stormys.net"><b>Visit Grid 01</b></a>
+      </td>
+      <td width="50%" align="center">
+        <img src="https://img.shields.io/badge/WAN%20Holdings-00fbff?style=for-the-badge&logo=server&logoColor=black" /><br />
+        <br />
+        <img src="https://img.shields.io/badge/SERVICE-CLOUD%20HOSTING-white?style=flat-square&color=00fbff" /><br />
+        <i>High-performance enterprise hosting solutions.</i><br />
+        <a href="https://wanholdings.llc"><b>Visit Grid 02</b></a>
+      </td>
+    </tr>
+  </table>
+</div>
 
 <br />
 
 ---
 
-### 🛠️ CORE TECHNOLOGIES (AQUA-STREAK)
+### 🛠️ TECHNOLOGICAL LOADOUT
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,nodejs,bun,rust,python,docker,kubernetes,mysql,mongodb,react,nextjs,tailwind,git&theme=dark" />
@@ -73,8 +83,9 @@
       </td>
     </tr>
     <tr>
-      <td colspan="2">
-        <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=ParrotXray&theme=tokyonight&background=0d1117&fire=00fbff&ring=00fbff&currStreakLabel=00fbff&sideNums=8b949e&sideLabels=8b949e&dates=8b949e&stroke=00fbff" />
+      <td colspan="2" align="center">
+        <br />
+        <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=ParrotXray&theme=tokyonight&background=0d1117&ring=00fbff&fire=00fbff&currStreakLabel=00fbff" />
       </td>
     </tr>
   </table>
@@ -84,7 +95,7 @@
 
 ---
 
-### 🌊 ACTIVITY FREQUENCY (CYBER-GRAPH)
+### 🌊 ACTIVITY FREQUENCY
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=ParrotXray&bg_color=0d1117&color=00fbff&line=00fbff&point=ffffff&area=true&hide_border=true" width="100%" />
@@ -113,5 +124,5 @@
 </div>
 
 <div align="center">
-  <sub>❤️ by evince</sub>
+  <sub>❤️ evince</sub>
 </div>
