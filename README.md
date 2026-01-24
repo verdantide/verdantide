@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=50&pause=1000&color=00fbff&width=435&lines=EVINCE;SYSTEM+ONLINE;ARCHITECT;FOUNDER" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=60&pause=1000&color=00fbff&center=true&vCenter=true&width=800&height=120&lines=EVINCE;SYSTEM+ONLINE;ARCHITECT;FOUNDER" alt="Typing SVG" />
 </div>
 
 <div align="center">
@@ -75,30 +75,26 @@
 <div align="center">
   <table width="100%">
     <tr>
-      <td width="50%">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api?username=ParrotXray&show_icons=true&theme=tokyonight&bg_color=0d1117&title_color=00fbff&icon_color=00fbff&text_color=8b949e&border_color=00fbff&hide_border=false" />
+      <td width="50%" align="center">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api?username=ParrotXray&show_icons=true&theme=tokyonight&title_color=00fbff&icon_color=00fbff&text_color=8b949e&bg_color=0d1117&border_color=00fbff&hide_border=false" />
       </td>
-      <td width="50%">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ParrotXray&layout=compact&theme=tokyonight&bg_color=0d1117&title_color=00fbff&icon_color=00fbff&text_color=8b949e&border_color=00fbff&hide_border=false" />
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" align="center">
-        <br />
-        <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=ParrotXray&theme=tokyonight&background=0d1117&ring=00fbff&fire=00fbff&currStreakLabel=00fbff" />
+      <td width="50%" align="center">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ParrotXray&layout=compact&theme=tokyonight&title_color=00fbff&text_color=8b949e&bg_color=0d1117&border_color=00fbff&hide_border=false" />
       </td>
     </tr>
   </table>
+  <br />
+  <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=ParrotXray&theme=tokyonight&background=0d1117&ring=00fbff&fire=00fbff&currStreakLabel=00fbff" />
 </div>
 
 <br />
 
 ---
 
-### 🌊 ACTIVITY FREQUENCY
+### 🌊 3D CONTRIBUTION GRID (ACTIVE)
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ParrotXray&bg_color=0d1117&color=00fbff&line=00fbff&point=ffffff&area=true&hide_border=true" width="100%" />
+  <img src="https://github-profile-3d-contrib.vercel.app/api?username=ParrotXray&theme=midnight" width="100%" />
 </div>
 
 <br />
@@ -124,5 +120,5 @@
 </div>
 
 <div align="center">
-  <sub>❤️ evince</sub>
+  <sub>❤️ by evince</sub>
 </div>
