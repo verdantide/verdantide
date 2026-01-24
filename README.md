@@ -84,7 +84,7 @@
     </tr>
   </table>
   <br />
-  <img width="100%" src="https://github-readme-streak-stats.herokuapp.com?user=verdantide&theme=tokyonight&fire=00fbff&ring=00fbff&currStreakLabel=00fbff&hide_border=false" />
+  <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=verdantide&theme=tokyonight&fire=00fbff&ring=00fbff&hide_border=false" />
 </div>
 
 <br />
