@@ -76,25 +76,25 @@
   <table width="100%">
     <tr>
       <td width="50%" align="center">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api?username=ParrotXray&show_icons=true&theme=tokyonight&title_color=00fbff&icon_color=00fbff&text_color=8b949e&bg_color=0d1117&border_color=00fbff&hide_border=false" />
+        <img width="100%" src="https://github-readme-stats.vercel.app/api?username=verdantide&show_icons=true&theme=tokyonight&title_color=00fbff&icon_color=00fbff&text_color=8b949e&border_color=00fbff&hide_border=false" />
       </td>
       <td width="50%" align="center">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ParrotXray&layout=compact&theme=tokyonight&title_color=00fbff&text_color=8b949e&bg_color=0d1117&border_color=00fbff&hide_border=false" />
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=verdantide&layout=compact&theme=tokyonight&title_color=00fbff&text_color=8b949e&border_color=00fbff&hide_border=false" />
       </td>
     </tr>
   </table>
   <br />
-  <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=ParrotXray&theme=tokyonight&background=0d1117&ring=00fbff&fire=00fbff&currStreakLabel=00fbff" />
+  <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=verdantide&theme=tokyonight&fire=00fbff&ring=00fbff" />
 </div>
 
 <br />
 
 ---
 
-### 🌊 3D CONTRIBUTION GRID (ACTIVE)
+### 🌊 ACTIVITY ANALYSIS (QUANTUM-WAVE)
 
 <div align="center">
-  <img src="https://github-profile-3d-contrib.vercel.app/api?username=ParrotXray&theme=midnight" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=verdantide&bg_color=0d1117&color=00fbff&line=00fbff&point=ffffff&area=true&hide_border=true" width="100%" />
 </div>
 
 <br />
